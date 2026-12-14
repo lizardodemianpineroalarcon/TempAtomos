@@ -1,0 +1,19 @@
+<resources>
+    <color name="bg_dark">#0D1117</color>
+    <color name="panel_dark">#161B22</color>
+    <color name="text_primary">#F0F6FC</color>
+    <color name="text_secondary">#8B949E</color>
+
+    <!-- 10 Familias químicas -->
+    <color name="fam_alkali">#D9534F</color>
+    <color name="fam_alkaline_earth">#F0AD4E</color>
+    <color name="fam_transition">#5BC0DE</color>
+    <color name="fam_post_transition">#428BCA</color>
+    <color name="fam_metalloid">#5CB85C</color>
+    <color name="fam_nonmetal">#9B59B6</color>
+    <color name="fam_halogen">#E67E22</color>
+    <color name="fam_noble_gas">#1ABC9C</color>
+    <color name="fam_lanthanide">#E84393</color>
+    <color name="fam_actinide">#A55EEA</color>
+</resources>
+  
